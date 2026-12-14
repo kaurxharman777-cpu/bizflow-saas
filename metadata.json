@@ -1,0 +1,6 @@
+{
+  "name": "BizFlow",
+  "description": "Universal multi-tenant business management SaaS with modular operations, AI business assistant, automation engine, analytics, and customer portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
